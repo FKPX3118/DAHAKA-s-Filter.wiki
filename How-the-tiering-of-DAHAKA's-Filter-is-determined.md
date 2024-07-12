@@ -1,4 +1,3 @@
-# How the tiering of DAHAKA's Filter is determined
 The tiering of DAHAKA's Filter is a meticulous process designed to enhance the player's experience by ensuring that valuable items are easily identifiable and that inventory management is efficient.
 
 &nbsp;
