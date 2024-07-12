@@ -1,3 +1,4 @@
+
 The tiering of DAHAKA's Filter is a meticulous process designed to enhance the player's experience by ensuring that valuable items are easily identifiable and that inventory management is efficient.
 
 &nbsp;
@@ -48,18 +49,16 @@ The numeric ratio between different tier boundaries, helping to maintain a balan
 Assume we have a range system $P_{i}$, each level's range can be represented as:
 
 $$
-\left\{
-\begin{array}{l}
-P_{i+1} \geq P_{i} \\[10pt]
-i \in \mathbb{N}^* \\[10pt]
-P_{i} \in \left( P_{i|\text{min}} , P_{i|\text{max}} \right] \\[10pt]
-P_{i+1|\text{min}} = P_{i|\text{max}} \\[10pt]
+\begin{cases}
+P_{i+1} \geq P_{i} \\
+i \in \mathbb{N}^* \\
+P_{i} \in \left( P_{i|\text{min}} , P_{i|\text{max}} \right] \\
+P_{i+1|\text{min}} = P_{i|\text{max}} \\
 P_{1|\text{min}} = 0
-\end{array}
-\right.
+\end{cases}
 $$
 
- we define valuable $\text{tier ratio} = r$, representing the ratio of the higher level price range to the lower level price range. That is:
+we define valuable $\text{tier ratio} = r$, representing the ratio of the higher level price range to the lower level price range. That is:
 
 $$r(x)= \frac{P_{i+1}}{P_{i}}$$
 
@@ -67,30 +66,32 @@ $$r(x)= \frac{P_{i+1}}{P_{i}}$$
 To prove that every point in the interval $P_{i+1}$ can be obtained using a constant $r \cdot P_i$, we can follow these steps:
 
 **Define the intervals**:
-	$$
-	\left\{
-	\begin{array}{l}
-    P_i \in (P_{i|\text{min}}, P_{i|\text{max}}]\\[10pt]
-    P_{i+1} \in (P_{i+1|\text{min}}, P_{i+1|\text{max}}]\\
-	\end{array}
-	\right.
-	$$
-	**Given conditions**:
-   	$$
-	\left\{
-	\begin{array}{l}
-   P_{i+1|\text{min}} = P_{i|\text{max}}\\[10pt]
-   P_{1|\text{min}} = 0\\[10pt]
-   P_{i|i = \infty} \in (P_{i|\text{min}}, \infty)\\
-	\end{array}
-	\right.
-	$$
-	The mathematical theory that can explain the uniformity of $\text{tier ratio r}$  is **Interval Arithmetic** and **Geometric Progressions**.
+
+$$
+\begin{cases}
+P_i \in (P_{i|\text{min}}, P_{i|\text{max}}]\\
+P_{i+1} \in (P_{i+1|\text{min}}, P_{i+1|\text{max}}]\\
+\end{cases}
+$$
+
+**Given conditions**:
+
+$$
+\begin{cases}
+P_{i+1|\text{min}} = P_{i|\text{max}}\\
+P_{1|\text{min}} = 0\\
+P_{i|i = \infty} \in (P_{i|\text{min}}, \infty)\\
+\end{cases}
+$$
+
+The mathematical theory that can explain the uniformity of $\text{tier ratio r}$  is **Interval Arithmetic** and **Geometric Progressions**.
 
 **Interval Arithmetic**
+
 Interval arithmetic deals with intervals rather than precise values. In your case, each level's price range is represented as an interval. The condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that the intervals are connected, meaning the maximum value of one interval is the minimum value of the next. This connection allows us to use a constant ratio $r$ to move from one interval to the next.
 
 **Geometric Progressions**
+
 A geometric progression (or geometric sequence) is a sequence of numbers where each term after the first is found by multiplying the previous term by a fixed, non-zero number called the common ratio. In your system, the price ranges can be seen as forming a geometric progression where:
 
 $$
@@ -218,29 +219,76 @@ In conclusion, we have proven that the tier ratio must be equal to the small sta
 
 ## Determine the Tiering
 
-### 1. Practical Tiering Implementation
+### 1. Tiering Category
 
 In practice, tiering is typically divided into the following categories:
 
 -   **S Tier**: This is the highest tier, usually containing the most valuable and rare items. For example, Divine Orbs are typically classified in the S Tier and are marked with a distinct “ting” sound to ensure players can immediately recognize their importance.
     
--   **A Tier**: This tier includes items of high value, though not as rare as those in the S Tier. Players often prioritize picking up these items when they encounter them.
+-   **A Tier**: This tier includes currencies of high value, though not as rare as those in the S Tier. But it still stays pretty rare to encounter.
     
--   **B Tier**: Items in this tier have moderate value and are commonly encountered during gameplay. While not as valuable as A or S Tier items, they are still worth picking up.
+-   **B Tier**: Currencies in this tier have moderate value and are more commonly encountered during gameplay. While not as valuable as A or S Tier items, they are very much worth picking up.
     
--   **C Tier**: Items in this tier have lower value and are frequently found in the game. Players may choose to pick these items up depending on their specific needs.
+-   **C Tier**: Items in this tier have lower value and are frequently found in the game.
     
--   **D Tier**: This tier contains the least valuable items, which players often ignore unless they have a specific use for them.
+-   **D Tier**: This tier contains even lower valuable currency, which players pick often.
     
--   **E+ Tier**: This tier includes items with special uses that, while not highly valuable, can be useful in certain situations.
+-   **E+ Tier**: This tier includes currencies or shards with low value, while not highly valuable, normal player still need picking them up.
     
--   **E- Tier**: Items in this tier have extremely low value and are generally not worth the player’s attention.
+-   **E- Tier**: This tier includes currencies or shards of very low value, might still worth picking at league start or in certain situations.
     
--   **Supplies 1**: This tier includes basic supplies such as potions and common materials that are essential during gameplay.
+-   **F Tier (Supplies 1)**: This tier includes extremely low value shards and materials, not worth picking up after league start.
     
--   **Supplies 2**: This tier includes advanced supplies such as high-level potions and rare materials that are particularly useful in specific scenarios.
-    
+-   **G Tier (Supplies 2)**: This tier includes shitty materials and shards, better never check them at all.
 
-Assume Divine Orbs are S tier, once the tier for Chaos Orbs is determined, the tier ratio $r$ is quickly established, which in turn helps determine the stack size $k$ and $K$. However, since the tier ratio $r$ is not necessarily an integer, the small stack size $k$ cannot be exactly equal to $r$. This is a common situation in practical applications, so we need to set an appropriate stack size and minimize any resulting side effects.
+### 2. Practical Case Adjustments
+
+Assume Divine Orbs are S tier, according to the system previously described, once the tier of Chaos Orbs is determined, the tier ratio $r$ is quickly established, which in turn helps determine the stack size $k$ and $K$. However, since the tier ratio $r$ is not necessarily an integer, the small stack size $k$ cannot be exactly equal to $r$. This is a common situation in practical applications, so we need to set an appropriate stack size and minimize any resulting side effects.
 
 Because item prices are discrete, even if the system cannot be perfectly implemented as previously defined, the prices of items may still fall within the correct range. This means that through reasonable adjustments and optimizations, the tiering system can closely approximate the ideal theoretical state in practice.
+
+**2.1 Let's check a perfect example**
+
+<img src="https://github.com/user-attachments/assets/a2c93afb-a742-45cb-afa2-cba0d4adf8e9" alt="Image" width="800">
+
+In this scenario, Chaos Orbs are placed in the D tier. The tier ratio $r$ is set to 3.01 to ensure the equivalent stack value just remains within the amplified window. The small stack size is 3, and the large stack size is 9, which works really well and psychologically satisfying. However, the Divine/Chaos ratio must be slightly higher than 81.26, which won't be the case commonly and constantly.
+
+**2.2 Let’s check another example**
+
+On day 3 of the Necropolis league, the Divine/Chaos ratio is around 107. Assuming Chaos Orbs are still in the D tier, the tier ratio $r$ is calculated as $107^{0.25} = 3.22$.
+
+<img src="https://github.com/user-attachments/assets/9b50afd6-6434-4093-8537-918f73150ee1" alt="Image" width="800">
+
+
+The deviation $\delta$ has risen to 20.03%. To reduce this, we can adjust the stack size values.
+
+<img src="https://github.com/user-attachments/assets/d220746a-e6d7-4b68-aa62-00fb59eefd71" alt="Image" width="800">
+
+
+By setting the small stack size to 3 and the large stack size to 10, we successfully lower $\delta$ to 10.39%. While this is not perfect, in certain situations, the equivalent stack value may not jump to the correct tier. Considering the small stack size percentage is 93.17%, there is a chance that a 3-stack currency’s equivalent value remains at its original tier. Mathematically, this chance is only 6.83%, but in practice, the case is more complex. Currency values are not evenly distributed, and many currencies share common trading values, such as 1 Chaos Orb.
+
+We need to adjust the base 1 Chaos tier value from 0.99 to slightly lower than the small stack size percentage 93.17%. This ensures that 1-c currencies function correctly.
+
+<img src="https://github.com/user-attachments/assets/3d67d921-64b0-47a3-a6d5-22d722e6dd32" alt="Image" width="800">
+
+Divine/Chaos ratio decreased to 99.98，we have to decide new $r$ but we can see that all data will change according to it, but in practice the convergence is rapid, so finally we can decide the value
+
+<img src="https://github.com/user-attachments/assets/a5b8e382-87f3-4210-b195-347ee591058d" alt="Image" width="800">
+
+**2.3 Let's check an extreme example**
+Let's assume Divine/Chaos ratio has reaching its peak which is 300c which happens, let's see what happens
+
+<img src="https://github.com/user-attachments/assets/650cb2ac-c03d-4003-b6e5-e8f7b943c84e" alt="Image" width="800">
+
+The high tier ratio $r$ of 4.23 has compressed the distribution of low-tier currencies. However, in a magic-find league with such a high Divine/Chaos ratio, low-tier currencies are typically not displayed. Additionally, a high tier ratio $r$ results in a very steep distribution for high-tier currencies. To address this, we can attempt to lower the base tier for Chaos Orbs to E+ tier.
+
+<img src="https://github.com/user-attachments/assets/717a5911-b2e8-4058-ad5a-b17ad7dc170b" alt="Image" width="800">
+
+## Conclusion
+
+The tiering system in DAHAKA's Filter is designed to optimize the player's experience by making valuable items easily identifiable and ensuring efficient inventory management. By categorizing items into different tiers and adjusting the tier ratio and stack sizes, we can create a balanced and logical progression of item values. This system not only helps players make informed decisions about what to pick up but also adapts to the fluctuating market conditions throughout a league.
+
+Through mathematical proofs and practical adjustments, we have demonstrated the rationality and effectiveness of this tiering system. While the ideal theoretical state may not always be perfectly achievable due to the discrete nature of item prices, reasonable adjustments and optimizations allow us to closely approximate it in practice. This ensures that players can enjoy a streamlined and efficient gameplay experience, focusing on the most valuable and relevant items.
+
+By continuously updating and refining the tiering system, we can maintain its relevance and usefulness, helping players navigate the complex economy of Path of Exile with confidence and ease.
+
