@@ -178,10 +178,10 @@ $$r = \frac{P_{i+1|\text{min}}}{P_{i|\text{min}}} \leq \frac{k \cdot P_{i+1|\tex
 Therefore, $$r \leq k$$
 
 Combining these results, we have:
-   $$ r \geq k \quad \text{and} \quad r \leq k $$
+   $$r \geq k \quad \text{and} \quad r \leq k$$
 
 Thus, it follows that:
-   $$ r = k $$
+   $$r = k$$
 
 Therefore, we have rigorously proved that the tier ratio $r$ is indeed equal to the constant $k$.
 
