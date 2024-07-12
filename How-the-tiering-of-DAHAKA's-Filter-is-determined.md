@@ -276,6 +276,7 @@ Divine/Chaos ratio decreased to 99.98，we have to decide new $r$ but we can see
 <img src="https://github.com/user-attachments/assets/a5b8e382-87f3-4210-b195-347ee591058d" alt="Image" width="800">
 
 **2.3 Let's check an extreme example**
+
 Let's assume Divine/Chaos ratio has reaching its peak which is 300c which happens, let's see what happens
 
 <img src="https://github.com/user-attachments/assets/650cb2ac-c03d-4003-b6e5-e8f7b943c84e" alt="Image" width="800">
