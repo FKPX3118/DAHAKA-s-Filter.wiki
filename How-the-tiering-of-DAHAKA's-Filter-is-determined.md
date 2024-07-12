@@ -88,11 +88,11 @@ The mathematical theory that can explain the uniformity of $\text{tier ratio r}$
 
 **Interval Arithmetic**
 
-Interval arithmetic deals with intervals rather than precise values. In your case, each level's price range is represented as an interval. The condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that the intervals are connected, meaning the maximum value of one interval is the minimum value of the next. This connection allows us to use a constant ratio $r$ to move from one interval to the next.
+Interval arithmetic deals with intervals rather than precise values. In this case, each level's price range is represented as an interval. The condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that the intervals are connected, meaning the maximum value of one interval is the minimum value of the next. This connection allows us to use a constant ratio $r$ to move from one interval to the next.
 
 **Geometric Progressions**
 
-A geometric progression (or geometric sequence) is a sequence of numbers where each term after the first is found by multiplying the previous term by a fixed, non-zero number called the common ratio. In your system, the price ranges can be seen as forming a geometric progression where:
+A geometric progression (or geometric sequence) is a sequence of numbers where each term after the first is found by multiplying the previous term by a fixed, non-zero number called the common ratio. In this system, the price ranges can be seen as forming a geometric progression where:
 
 $$
 P_{i+1} = r \cdot P_i
