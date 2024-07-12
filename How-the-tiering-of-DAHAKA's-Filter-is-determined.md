@@ -288,6 +288,7 @@ The high tier ratio $r$ of 4.23 has compressed the distribution of low-tier curr
 Conversely, if the Divine/Chaos ratio becomes very low one day, we can also raise the base tier for Chaos Orbs to achieve a better tier ratio.
 
 **2.4 Lock the Variable as Needed**
+
 We can choose to lock the variable at the desired value. For example, we can set the perfect ratio $r$ to around 3, with a small stack size of 3 and a large stack size of 9. This approach leads us to a certain chaos base tier. In this scenario, we typically won’t achieve a sharp chaos tier; instead, the chaos value remains in the middle of the tier.
 
 <img src="https://github.com/user-attachments/assets/81fb7bf7-5632-40da-9351-98dc6197d359" alt="Image" width="800">
