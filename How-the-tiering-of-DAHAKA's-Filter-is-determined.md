@@ -247,11 +247,15 @@ Assume Divine Orbs are S tier, according to the system previously described, onc
 
 Because item prices are discrete, even if the system cannot be perfectly implemented as previously defined, the prices of items may still fall within the correct range. This means that through reasonable adjustments and optimizations, the tiering system can closely approximate the ideal theoretical state in practice.
 
+&nbsp;
+
 **2.1 Let's check a perfect example**
 
 <img src="https://github.com/user-attachments/assets/a2c93afb-a742-45cb-afa2-cba0d4adf8e9" alt="Image" width="800">
 
 In this scenario, Chaos Orbs are placed in the D tier. The tier ratio $r$ is set to 3.01 to ensure the equivalent stack value remains just around the amplified window. The small stack size is 3, and the large stack size is 9, which works really well and psychologically satisfying. However, the Divine/Chaos ratio must be slightly higher than 81.26, which won't be the case commonly and constantly.
+
+&nbsp;
 
 **2.2 Let’s check another example**
 
@@ -275,6 +279,8 @@ Divine/Chaos ratio decreased to 99.98，we have to decide new $r$ but we can see
 
 <img src="https://github.com/user-attachments/assets/a5b8e382-87f3-4210-b195-347ee591058d" alt="Image" width="800">
 
+&nbsp;
+
 **2.3 Let's check an extreme example**
 
 Let's assume Divine/Chaos ratio has reaching its peak which is 300, let's see what happens
@@ -287,11 +293,15 @@ The high tier ratio $r$ of 4.23 has compressed the distribution of low-tier curr
 
 Conversely, if the Divine/Chaos ratio becomes very low one day, we can also raise the base tier for Chaos Orbs to achieve a better tier ratio.
 
+&nbsp;
+
 **2.4 Lock the Variable as Needed**
 
 We can choose to lock the variable at the desired value. For example, we can set the perfect ratio $r$ to around 3, with a small stack size of 3 and a large stack size of 9. This approach leads us to a certain chaos base tier. In this scenario, we typically won’t achieve a sharp chaos tier; instead, the chaos value remains in the middle of the tier.
 
 <img src="https://github.com/user-attachments/assets/81fb7bf7-5632-40da-9351-98dc6197d359" alt="Image" width="800">
+
+&nbsp;
 
 ## Conclusion
 
