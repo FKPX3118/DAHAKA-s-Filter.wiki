@@ -277,13 +277,15 @@ Divine/Chaos ratio decreased to 99.98，we have to decide new $r$ but we can see
 
 **2.3 Let's check an extreme example**
 
-Let's assume Divine/Chaos ratio has reaching its peak which is 300c which happens, let's see what happens
+Let's assume Divine/Chaos ratio has reaching its peak which is 300, let's see what happens
 
 <img src="https://github.com/user-attachments/assets/650cb2ac-c03d-4003-b6e5-e8f7b943c84e" alt="Image" width="800">
 
 The high tier ratio $r$ of 4.23 has compressed the distribution of low-tier currencies. However, in a magic-find league with such a high Divine/Chaos ratio, low-tier currencies are typically not displayed. Additionally, a high tier ratio $r$ results in a very steep distribution for high-tier currencies. To address this, we can attempt to lower the base tier for Chaos Orbs to E+ tier.
 
 <img src="https://github.com/user-attachments/assets/717a5911-b2e8-4058-ad5a-b17ad7dc170b" alt="Image" width="800">
+
+Conversely, if the Divine/Chaos ratio becomes very low one day, we can also raise the base tier for Chaos Orbs to achieve a better tier ratio.
 
 ## Conclusion
 
