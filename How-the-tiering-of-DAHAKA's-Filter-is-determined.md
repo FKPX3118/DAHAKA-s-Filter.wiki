@@ -101,11 +101,7 @@ $$
 This relationship holds for all points within the intervals, not just the boundary points. The condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that the intervals are connected in such a way that the ratio $r$ can be consistently applied across the entire range.
 
 **Detailed Explanation**
-Given the condition
-$$
-P_{i+1|\text{min}} = P_{i|\text{max}}
-$$
-This means that the minimum value of the interval $P_{i+1}$ is equal to the maximum value of the interval $P_i$. Now, assume there exists a constant $r$ such that:
+Given the condition $P_{i+1|\text{min}} = P_{i|\text{max}}$, This means that the minimum value of the interval $P_{i+1}$ is equal to the maximum value of the interval $P_i$. Now, assume there exists a constant $r$ such that:
 
 $$
 P_{i+1} = r \cdot P_i
@@ -175,13 +171,17 @@ Substituting into the above equation, we get:
 
 $$r = \frac{P_{i+1|\text{min}}}{P_{i|\text{min}}} \leq \frac{k \cdot P_{i+1|\text{min}}}{P_{i+1|\text{min}}} = k$$
 
-Therefore, $$r \leq k$$
+Therefore, 
+
+$$r \leq k$$
 
 Combining these results, we have:
-   $$r \geq k \quad \text{and} \quad r \leq k$$
+
+$$r \geq k \quad \text{and} \quad r \leq k$$
 
 Thus, it follows that:
-   $$r = k$$
+
+$$r = k$$
 
 Therefore, we have rigorously proved that the tier ratio $r$ is indeed equal to the constant $k$.
 
@@ -207,7 +207,9 @@ Substituting into the above equation, we get:
 
 $$r^2 = \frac{P_{i+2}}{P_{i}} = \frac{k^2 \cdot P_{i}}{P_{i}} = K$$
 
-Therefore, $$K = r^2 = k^2$$
+Therefore, 
+
+$$K = r^2 = k^2$$
 
 meaning the large stack size is the square of the small stack size
 
