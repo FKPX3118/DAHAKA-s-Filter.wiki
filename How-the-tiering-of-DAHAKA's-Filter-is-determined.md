@@ -107,7 +107,9 @@ $$
 P_{i+1} = r \cdot P_i
 $$
 
-where $$P_i \in (P_{i|\text{min}}, P_{i|\text{max}}]$$
+where 
+
+$$P_i \in (P_{i|\text{min}}, P_{i|\text{max}}]$$
 
 Since $P_{i+1|\text{min}} = P_{i|\text{max}}$, we can substitute $P_{i|\text{max}}$ into the equation:
 
@@ -147,17 +149,19 @@ We need to prove that in order to satisfy this system perfectly, for each level,
 
 Assume $P_{i|\text{max}}$ and $P_{i+1|\text{max}}$ are adjacent level price upper bound, then:
 
-   $$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}}$$
+$$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}}$$
 
-   Since $\text{small stack size} = k$, when the price is multiplied by $k$, the price range rises by one level, so:
+Since $\text{small stack size} = k$, when the price is multiplied by $k$, the price range rises by one level, so:
 
-   $$P_{i+1|\text{max}} \geq k \cdot P_{i|\text{max}}$$
+$$P_{i+1|\text{max}} \geq k \cdot P_{i|\text{max}}$$
 
-   Substituting into the above equation, we get:
+Substituting into the above equation, we get:
 
-   $$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}} \geq \frac{k \cdot P_{i+1|\text{max}}}{P_{i+1|\text{max}}} = k$$
+$$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}} \geq \frac{k \cdot P_{i+1|\text{max}}}{P_{i+1|\text{max}}} = k$$
 
-   Therefore, $$r \geq k$$
+Therefore, 
+
+$$r \geq k$$
 
 Assume $P_{i|\text{min}}$ and $P_{i+1|\text{min}}$ are adjacent level price lower bounds, then:
 
