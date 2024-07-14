@@ -259,7 +259,7 @@ Because item prices are discrete, even if the system cannot be perfectly impleme
 
 <img src="https://github.com/user-attachments/assets/a2c93afb-a742-45cb-afa2-cba0d4adf8e9" alt="Image" width="800">
 
-In this scenario, Chaos Orbs are placed in the D tier. The tier ratio $r$ is set to 3.01 to ensure the equivalent stack value remains just around the amplified window. The small stack size is 3, and the large stack size is 9, which works really well and psychologically satisfying. However, the Divine/Chaos ratio must be slightly higher than 81.26, which won't be the case commonly and constantly.
+In this scenario, Chaos Orbs are placed in the D tier. The tier ratio $r$ is set to 3.01 to ensure the equivalent stack value remains just around the amplified window. The small stack size is 3, and the large stack size is 9, which works really well and psychologically satisfying. However, the Divine/Chaos ratio must be higher than 81.26, which won't be the case commonly and constantly.
 
 &nbsp;
 
