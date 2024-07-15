@@ -123,7 +123,7 @@ $$
 P_{i|\text{max}} = r \cdot P_{i|\text{min}}
 $$
 
-For any point $P_{i+1}$ within the interval $(P_{i+1|\text{min}}, P_{i+1|\text{max}}]$, there exists a corresponding point $P_i$ within the interval $(P_{i|\text{min}}, P_{i|\text{max}}]$ such that:
+For any point $P_{i+1} \in (P_{i+1|\text{min}}, P_{i+1|\text{max}}]$, there exists a corresponding point $P_i \in (P_{i|\text{min}}, P_{i|\text{max}}]$ such that:
 
 $$
 P_{i+1} = r \cdot P_i
