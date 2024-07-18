@@ -37,7 +37,7 @@ We welcome contributions from the community! If you have suggestions, improvemen
 
 ## Contact
 
-For any questions or feedback, feel free to reach out via [GitHub Issues](https://github.com/FKPX3118/DAHAKA-s-Filter/issues) or contact us directly at your-email@example.com.
+For any questions or feedback, feel free to reach out via [GitHub Issues](https://github.com/FKPX3118/DAHAKA-s-Filter/issues).
 
 ---
 
