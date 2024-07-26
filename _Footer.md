@@ -2,15 +2,6 @@
 
 Welcome to the official wiki for **DAHAKA's Filter**! This wiki is designed to provide comprehensive information about the filter, including its tiering system, customization options, and multilingual support.
 
-## Contents
-
-- Introduction
-- How the Tiering of DAHAKA's Filter is Determined
-- 繁體中文主頁
-- 简体中文主页
-- Contributing
-- Contact
-
 ## Introduction
 
 **DAHAKA's Filter** is a meticulously crafted item filter for Path of Exile, aimed at enhancing your gameplay experience by highlighting valuable items and hiding clutter. Whether you're a seasoned player or a beginner, this filter is designed to meet your needs.
