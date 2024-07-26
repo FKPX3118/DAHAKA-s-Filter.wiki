@@ -12,7 +12,7 @@ Learn about the methodology behind the tiering system of DAHAKA's Filter. This s
 
 ## Leveling Add-On Details
 
-For detailed information on the leveling add-on, please visit the Leveling Add-On Details page. [Read more](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/Leveling-Add%E2%80%90On-Details)
+For detailed information on the leveling add-on, please visit the Leveling Add-On Details page. [Read more](https://github.com/FKPX3118/DAHAKA-s-Filter/blob/main/Leveling%20Add-On%20Details.md)
 
 ## 繁體中文主頁
 
