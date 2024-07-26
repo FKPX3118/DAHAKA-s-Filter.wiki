@@ -1,7 +1,3 @@
-Sure, I'll provide the information in a plain text format that you can easily copy and paste:
-
----
-
 # DAHAKA's Filter Wiki
 
 Welcome to the official wiki for **DAHAKA's Filter**! This wiki is designed to provide comprehensive information about the filter, including its tiering system, customization options, and multilingual support.
@@ -23,6 +19,10 @@ Welcome to the official wiki for **DAHAKA's Filter**! This wiki is designed to p
 
 Learn about the methodology behind the tiering system of DAHAKA's Filter. This section explains the criteria and processes used to categorize items. [Read more](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/How-the-tiering-of-DAHAKA's-Filter-is-determined).
 
+## Leveling Add-On Details
+
+For detailed information on the leveling add-on, please visit the Leveling Add-On Details page. [Read more](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/Leveling-Add%E2%80%90On-Details)
+
 ## 繁體中文主頁
 
 歡迎來到 **DAHAKA's Filter** 的官方維基！這裡提供了有關過濾器的全面信息，包括分層系統、自定義選項和多語言支持。[閱讀更多](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/繁體中文主頁).
@@ -43,6 +43,3 @@ For any questions or feedback, feel free to reach out via [GitHub Issues](https:
 
 Thank you for using **DAHAKA's Filter**! We hope this wiki helps you get the most out of your Path of Exile experience.
 
----
-
-You can copy and paste this text into your wiki home page. Let me know if there's anything else you need!
