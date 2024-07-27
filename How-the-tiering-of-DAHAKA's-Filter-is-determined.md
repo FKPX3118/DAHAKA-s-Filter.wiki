@@ -101,6 +101,7 @@ $$
 This relationship holds for all points within the intervals, not just the boundary points. The condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that the intervals are connected in such a way that the ratio $r$ can be consistently applied across the entire range.
 
 **Detailed Explanation**
+
 Given the condition $P_{i+1|\text{min}} = P_{i|\text{max}}$, This means that the minimum value of the interval $P_{i+1}$ is equal to the maximum value of the interval $P_i$. Now, assume there exists a constant $r$ such that:
 
 $$
