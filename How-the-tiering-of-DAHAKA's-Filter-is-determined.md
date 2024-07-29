@@ -250,7 +250,7 @@ In practice, tiering is typically divided into the following categories:
 
 ### 2. Practical Case Adjustments
 
-Assume Divine Orbs are S tier, according to the system previously described, once the tier of Chaos Orbs is determined, the tier ratio $r$ is quickly established, which in turn helps determine the stack size $k$ and $K$. However, since the tier ratio $r$ is not necessarily an integer, the small stack size $k$ cannot be exactly equal to $r$. This is a common situation in practical applications, so we need to set an appropriate stack size and minimize any resulting side effects.
+Assume Divine Orbs are the S tier baseline for easier explanation. According to the previously described system, once the tier of Chaos Orbs is determined, the tier ratio $r$ is quickly established. This ratio helps determine the stack sizes $k$ and $K$. However, since the tier ratio $r$ is not necessarily an integer, the small stack size $k$ cannot be exactly equal to $r$. This is a common situation in practical applications, so we need to set an appropriate stack size and minimize any resulting side effects.
 
 Because item prices are discrete, even if the system cannot be perfectly implemented as previously defined, the prices of items may still fall within the correct range. This means that through reasonable adjustments and optimizations, the tiering system can closely approximate the ideal theoretical state in practice.
 
