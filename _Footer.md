@@ -16,11 +16,11 @@ For detailed information on the leveling add-on, please visit the Leveling Add-O
 
 ## 繁體中文主頁
 
-歡迎來到 **DAHAKA's Filter** 的官方維基！這裡提供了有關過濾器的全面信息，包括分層系統、自定義選項和多語言支持。[閱讀更多](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/繁體中文主頁).
+歡迎來到 **DAHAKA's Filter** 的官方維基！這裡提供了有關過濾器的全面信息。[閱讀更多](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/繁體中文主頁).
 
 ## 简体中文主页
 
-欢迎来到 **DAHAKA's Filter** 的官方维基！这里提供了有关过滤器的全面信息，包括分层系统、自定义选项和多语言支持。[阅读更多](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/简体中文主页).
+欢迎来到 **DAHAKA's Filter** 的官方维基！这里提供了有关过滤器的全面信息。[阅读更多](https://github.com/FKPX3118/DAHAKA-s-Filter/wiki/简体中文主页).
 
 ## Contributing
 
