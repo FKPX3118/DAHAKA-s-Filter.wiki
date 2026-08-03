@@ -6,19 +6,19 @@ The tiering of DAHAKA's Filter is a meticulous process designed to enhance the p
 ## The Goal of Tiering
 
 ### 1. **Spreading Item Distribution**
-The primary objective is to ensure all items are distributed across a spectrum. This helps players identify the rarity and value of items more easily. By categorizing items into different tiers, players can quickly discern which items are common and which are rare, thus facilitating informed decisions about what to pick up and what to leave behind. Items should be evenly distributed across all tiers; if many items are concentrated in one tier, it indicates an imbalance that can hinder the filter's effectiveness.
+The primary objective is to ensure all items are distributed across a spectrum. This helps players identify the rarity and value of items more easily. By categorizing items into different tiers, players can quickly discern which items are common and which are rare, thus facilitating informed decisions about what to pick up and what to leave behind. Items should be evenly distributed across all tiers; if items cluster heavily within a single tier, this creates imbalance and reduces the filter’s effectiveness.
 
 ### 2. **Identifying Item Value**
-Another crucial goal is to make it straightforward for players to recognize the value of the items they encounter. This aids in managing inventory space more efficiently by prioritizing valuable items. Similar value items should be grouped within the same tier, and the value boundaries between tiers should be easily distinguishable by players to avoid confusion and ensure clarity.
+Another crucial goal is to make it straightforward for players to recognize the value of the items they encounter. This aids in managing inventory space more efficiently by prioritizing valuable items. Items of similar value should be grouped within the same tier, and the value boundaries between tiers should be easily distinguishable by players to avoid confusion and ensure clarity.
 
 &nbsp;
 
 ## Currency Tiering and Stacks
-Currency tiering is the basis of all tiering in Path of Exile because PoE is fundamentally a trade game. The value and utility of items are often determined by their trade potential. Therefore, for currency items, tiering must account for stack sizes. Currency items often drop in stacks, and the filter must handle these appropriately. Higher-tier currency items might be highlighted even in smaller stacks, while lower-tier currency items might only be highlighted when they drop in larger stacks. This ensures that players can efficiently collect and manage their currency without unnecessary clutter.
+Currency tiering is the basis of all tiering in Path of Exile because PoE is fundamentally a trade game. The value and utility of items are often determined by their trade potential. Therefore, for currency items, tiering must account for stack sizes. Currency items often drop in stacks, and the filter requires dedicated rules to handle stack sizing. Higher-tier currency items might be highlighted even in smaller stacks, while lower-tier currency items might only be highlighted when they drop in larger stacks. This ensures that players can efficiently collect and manage their currency without unnecessary clutter.
 
 &nbsp;
 
-## Key Numeric Values in Tiering
+## Core Numeric Parameters of Tiering
 
 ### 1. Divine/Chaos Ratio
 This ratio determines the relative value of Divine Orbs to Chaos Orbs. This ratio helps in setting the value boundaries for different tiers.
@@ -30,23 +30,23 @@ Currency exceeding the small stack size will be considered 1 tier higher.
 Currency exceeding the large stack size will be considered 2 tiers higher.
 
 ### 4. Tier Ratio
-The numeric ratio between different tier boundaries, helping to maintain a balanced and logical progression of item values.
+The fixed numerical ratio between adjacent tier value boundaries, helping to maintain a balanced and logical progression of item values.
 
 &nbsp;
 
 ## Philosophy of Tiering
 
-1. By setting the Chaos Orb close to the lower boundary of its tier, players can easily identify items in this tier valued at more than 1 Chaos Orb. This approach helps maintain a clear threshold for item valuation. Similarly, setting the Divine Orb the same ensures that high-value items are appropriately categorized. These two currencies are the most frequently used in trading, so making their clear delineation is crucial for effective market transactions.
+1. By setting the Chaos Orb close to the lower boundary of its tier, players can easily identify items in this tier valued at more than 1 Chaos Orb. This approach helps maintain a clear threshold for item valuation. Similarly, setting the Divine Orb the same ensures that high-value items are appropriately categorized. These two currencies are the most frequently used in trading, so clear delineation of these two currencies is critical for effective market transactions.
 
-2. The prices of items fluctuate throughout the different stages of a league. Consequently, it is essential to continuously update the tiering system to reflect these changes accurately. This ongoing adjustment ensures that the tiering remains relevant and useful for players, allowing them to make informed decisions based on the most current market conditions.
+2. The item prices fluctuate across league stages. Consequently, it is essential to continuously update the tiering system to reflect these changes accurately. This ongoing adjustment ensures that the tiering remains relevant and useful for players, allowing them to make informed decisions based on the most current market conditions.
 
 3. Unlike evenly distributed numerical values, item prices in the game often cluster around specific points. For instance, many items are commonly priced at 1 Chaos Orb, 1 Divine Orb, 0.5 Divine Orbs, or 0.9 Divine Orbs. Additionally, players frequently set prices at rounded values such as 5 Chaos Orbs, 10 Chaos Orbs, or multiples of 5 Chaos Orbs. It is crucial to consider these pricing patterns when establishing tiers, as they reflect common trading practices and player preferences. By accounting for these tendencies, the tiering system can more accurately represent the market and facilitate smoother transactions.
 
 &nbsp;
 
-## Proof of rationality of this system
+## Rationality Verification of the Tiering System
 
-Assume we have a range system $P_{i}$, each level's range can be represented as:
+Based on the above philosophy, a mathematical model can be built to verify the internal consistency of this tiering system. Assume we have a range system $P_{i}$, each level's range can be represented as:
 
 $$
 \begin{cases}
@@ -58,9 +58,9 @@ P_{1|\text{min}} = 0
 \end{cases}
 $$
 
-we define valuable $\text{tier ratio} = r$, representing the ratio of the higher level price range to the lower level price range. That is:
+we define $\text{tier ratio} = r$, representing the ratio of the higher level price range to the lower level price range. That is:
 
-$$r(x)= \frac{P_{i+1}}{P_{i}}$$
+$$r= \frac{P_{i+1}}{P_{i}}$$
 
 ### 1. Proof of Uniform Tier Ratio
 To prove that every point in the interval $P_{i+1}$ can be obtained using a constant $r \cdot P_i$, we can follow these steps:
@@ -138,7 +138,7 @@ In summary, the condition $P_{i+1|\text{min}} = P_{i|\text{max}}$ ensures that t
 
 ### 2. Proof of Relationship between Stack Size and Tier Ratio
 
-We define a constant $\text{small stack size}=k$. When an item's price is multiplied by this constant, its price range rises by one level. 
+We define a constant $\text{small stack size}=k$. When the total value of a currency stack is multiplied by this constant, the stacked tier is elevated by one level. 
 
 $$k \cdot P_{i} \in (P_{i+1|\text{min}} , P_{i+1|\text{max}}]$$
 
@@ -158,7 +158,7 @@ $$P_{i+1|\text{max}} \geq k \cdot P_{i|\text{max}}$$
 
 Substituting into the above equation, we get:
 
-$$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}} \geq \frac{k \cdot P_{i+1|\text{max}}}{P_{i+1|\text{max}}} = k$$
+$$r = \frac{P_{i+1|\text{max}}}{P_{i|\text{max}}} \geq \frac{k \cdot P_{i|\text{max}}}{P_{i|\text{max}}} = k$$
 
 Therefore, 
 
@@ -174,7 +174,7 @@ $$P_{i+1|\text{min}} \leq k \cdot P_{i|\text{min}}$$
 
 Substituting into the above equation, we get:
 
-$$r = \frac{P_{i+1|\text{min}}}{P_{i|\text{min}}} \leq \frac{k \cdot P_{i+1|\text{min}}}{P_{i+1|\text{min}}} = k$$
+$$r = \frac{P_{i+1|\text{min}}}{P_{i|\text{min}}} \leq \frac{k \cdot P_{i|\text{min}}}{P_{i|\text{min}}} = k$$
 
 Therefore, 
 
